@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Luxury Fleet Concepts | Black & Gold</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { DEFAULT: '#D4AF37', hover: '#F3E5AB', dark: '#AA8529' },
+                        brandBlack: '#0a0a0a',
+                        surface: '#141414',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #000; color: #fff; }
+        .clip-diagonal { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .hover-slide-up .reveal-content { transform: translateY(100%); transition: transform 0.4s ease-in-out; }
+        .hover-slide-up:hover .reveal-content { transform: translateY(0); }
+        .glass { background: rgba(10, 10, 10, 0.85); backdrop-filter: blur(8px); }
+        .dotted-leader { position: relative; overflow: hidden; }
+        .dotted-leader::after { content: "..........................................................................."; position: absolute; left: 0; bottom: 4px; z-index: 1; letter-spacing: 2px; color: rgba(212, 175, 55, 0.3); width: 100%; white-space: nowrap; }
+        .dotted-text { background-color: #141414; position: relative; z-index: 2; }
+    </style>
+</head>
+<body class="font-sans antialiased pb-32">
+
+    <!-- SVG Icon Sprite (Optimizes code size by reusing icons) -->
+    <svg width="0" height="0" class="hidden">
+        <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></symbol>
+        <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></symbol>
+        <symbol id="icon-ac" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></symbol>
+        <symbol id="icon-luggage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></symbol>
+        <symbol id="icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    </svg>
+
+    <header class="text-center py-16 border-b border-gold/20 mb-16 bg-surface">
+        <h1 class="text-4xl md:text-5xl font-serif text-gold mb-4">10 Exclusive Fleet Designs</h1>
+        <p class="text-gray-400 font-light max-w-2xl mx-auto">Review 10 distinct, fully coded variations below. All feature the Rolls Royce Ghost, 6 details, and action buttons.</p>
+    </header>
+
+
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+
+
+
+
+<!-- CONCEPT 7: Centered Boutique -->
+        <div>
+            
+            <div class="max-w-sm mx-auto md:mx-0 bg-brandBlack rounded-3xl border border-gold/20 p-2 text-center">
+                <div class="rounded-2xl overflow-hidden mb-5">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800&auto=format&fit=crop" class="w-full h-52 object-cover" alt="Rolls Royce Ghost">
+                </div>
+                <h3 class="text-2xl font-serif text-gold mb-1">Rolls Royce Ghost</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-[0.3em] mb-6">Executive Class</p>
+                
+                <div class="flex flex-wrap justify-center gap-2 mb-8 px-4">
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">4 Passengers</span>
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">Multi-Language</span>
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">Climate AC</span>
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">2 Suitcases</span>
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">Automatic</span>
+                    <span class="bg-surface text-gray-300 text-xs px-3 py-1.5 rounded-full border border-white/5">Starlight Roof</span>
+                </div>
+
+                <div class="px-4 pb-4 space-y-3">
+                    <button class="w-full bg-gradient-to-r from-gold to-gold-dark text-black font-bold py-3.5 rounded-full shadow-[0_4px_15px_rgba(212,175,55,0.3)] hover:scale-[1.02] transition-transform">Book Now</button>
+                    <button class="w-full bg-transparent text-white font-semibold py-3.5 rounded-full border border-white/20 hover:border-gold transition-colors flex justify-center items-center gap-2">
+                        <svg class="w-5 h-5"><use href="#icon-whatsapp"></use></svg> WhatsApp Request
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+
+
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+<!-- =========================>>>>> Car No Seven <<<<<============================= -->
+
+   
+
+        
+       
+    </div>
+
+</body>
+</html>

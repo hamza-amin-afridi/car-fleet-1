@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Fleet Collection</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Icons (FontAwesome for WhatsApp) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGold: '#F0A500', 
+                        brandGoldHover: '#D48F00',
+                        brandBlack: '#0f0f0f',
+                        waGreen: '#25D366',
+                        cardBg: '#121212',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+
+        /* Card Hover Effects */
+        .fleet-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .fleet-card:hover {
+            transform: translateY(-8px);
+            border-color: #F0A500;
+            box-shadow: 0 20px 40px -10px rgba(240, 165, 0, 0.15);
+        }
+
+        .fleet-card:hover .card-image {
+            transform: scale(1.08);
+        }
+
+        /* Feature Pill Styling */
+        .feature-pill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .fleet-card:hover .feature-pill {
+            border-color: rgba(240, 165, 0, 0.3);
+            background: rgba(240, 165, 0, 0.05);
+        }
+
+          /* Button Animations */
+        /* Outlined -> Solid */
+        .btn-rent {
+            background-color: transparent;
+            color: #F0A500;
+            border: 2px solid #F0A500;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 52px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        .btn-rent:hover {
+            background-color: #F0A500;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(240, 165, 0, 0.4);
+        }
+        
+        /* Solid -> Outlined with WhatsApp Color */
+        .btn-whatsapp {
+            background-color: white;
+            color: #25D366;
+            border: 2px solid white;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 52px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        .btn-whatsapp:hover {
+            background-color: transparent;
+            border-color: #25D366;
+            color: #25D366;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(37, 211, 102, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col items-center justify-center py-12 px-4 sm:px-6">
+
+    <div class="max-w-7xl w-full mx-auto space-y-12">
+        
+        <!-- Header -->
+        <div class="text-center space-y-4">
+            <h2 class="text-brandGold tracking-[0.2em] text-sm uppercase font-bold">Premium Selection</h2>
+            <h1 class="text-4xl md:text-5xl font-serif text-white">Choose Your Journey</h1>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- CAR 1: Rolls Royce Ghost -->
+            <div class="fleet-card group bg-cardBg border border-white/10 rounded-[2rem] overflow-hidden flex flex-col">
+                <!-- Image Container -->
+                <div class="h-64 overflow-hidden relative w-full bg-white rounded-t-[2rem] flex items-center justify-center p-6">
+                    <img src="https://brightscab.com/wp-content/uploads/2026/02/13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview.png" 
+                         alt="Rolls Royce Ghost" 
+                         class="card-image max-h-full w-auto object-contain transition duration-700 ease-out">
+                    <div class="absolute top-4 right-4 bg-brandGold text-black text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">
+                        Luxury
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-serif text-brandGold mb-2 transition-colors">Rolls Royce Ghost</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-2">Experience the pinnacle of automotive luxury with unmatched comfort.</p>
+                    
+                    <!-- Scattered Features -->
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Starlight Roof</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Massage Seats</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Privacy Suite</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Bespoke Audio</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Fridge</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Whisper Quiet</span>
+                    </div>
+
+                    <!-- Buttons Container -->
+                    <div class="mt-auto flex flex-row items-center gap-3 w-full">
+                        <button class="btn-rent flex-1 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase">
+                            Rent Now
+                        </button>
+                        <a href="https://wa.me/966505330607?text=Hi%20One%20Click%202%20Trip%0AI%20am%20interested%20in%20this%20Rolls%20Royce%20Ghost%0Acan%20I%20get%20any%20quotation%0AThanks" 
+                           target="_blank"
+                           class="btn-whatsapp flex-1 rounded-full text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAR 2: BMW 730 Li Newer Model -->
+            <div class="fleet-card group bg-cardBg border border-white/10 rounded-[2rem] overflow-hidden flex flex-col">
+                <div class="h-64 overflow-hidden relative w-full bg-white rounded-t-[2rem] flex items-center justify-center p-6">
+                    <img src="https://brightscab.com/wp-content/uploads/2026/02/13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview.png" 
+                         alt="BMW 730 Li" 
+                         class="card-image max-h-full w-auto object-contain transition duration-700 ease-out">
+                    <div class="absolute top-4 right-4 bg-brandGold text-black text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">
+                        Executive
+                    </div>
+                </div>
+
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-serif text-brandGold mb-2 transition-colors">BMW 730 Li <span class="text-sm font-sans font-normal text-gray-500 block mt-1">Newer Model</span></h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-2">Cutting-edge technology meets executive comfort in this flagship sedan.</p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Executive Lounge</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Gesture Control</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Sky Lounge</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Rear Tablet</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Heated Arms</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">B&W Sound</span>
+                    </div>
+
+                    <div class="mt-auto flex flex-row items-center gap-3 w-full">
+                        <button class="btn-rent flex-1 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase">
+                            Rent Now
+                        </button>
+                        <a href="https://wa.me/966505330607?text=Hi%20One%20Click%202%20Trip%0AI%20am%20interested%20in%20this%20BMW%20730%20Li%20Newer%20Model%0Acan%20I%20get%20any%20quotation%0AThanks" 
+                           target="_blank"
+                           class="btn-whatsapp flex-1 rounded-full text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAR 3: Mercedes S Class Newer Model -->
+            <div class="fleet-card group bg-cardBg border border-white/10 rounded-[2rem] overflow-hidden flex flex-col">
+                <div class="h-64 overflow-hidden relative w-full bg-white rounded-t-[2rem] flex items-center justify-center p-6">
+                    <img src="https://brightscab.com/wp-content/uploads/2026/02/13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview.png" 
+                         alt="Mercedes S Class" 
+                         class="card-image max-h-full w-auto object-contain transition duration-700 ease-out">
+                    <div class="absolute top-4 right-4 bg-brandGold text-black text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">
+                        Premium
+                    </div>
+                </div>
+
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-serif text-brandGold mb-2 transition-colors">Mercedes S Class <span class="text-sm font-sans font-normal text-gray-500 block mt-1">Newer Model</span></h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-2">The standard for luxury chauffeured travel, offering a serene journey.</p>
+                    
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">First Class Rear</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Burmester 4D</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Ambient Light</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Leg Rest</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">Energizing Comfort</span>
+                        <span class="feature-pill text-[11px] px-3 py-1.5 rounded-full text-gray-300">MBUX Tab</span>
+                    </div>
+
+                    <div class="mt-auto flex flex-row items-center gap-3 w-full">
+                        <button class="btn-rent flex-1 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase">
+                            Rent Now
+                        </button>
+                        <a href="https://wa.me/966505330607?text=Hi%20One%20Click%202%20Trip%0AI%20am%20interested%20in%20this%20Mercedes%20S%20Class%20Newer%20Model%0Acan%20I%20get%20any%20quotation%0AThanks" 
+                           target="_blank"
+                           class="btn-whatsapp flex-1 rounded-full text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

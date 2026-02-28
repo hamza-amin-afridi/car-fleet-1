@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Fleet</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+gold:{DEFAULT:'#D4AF37',light:'#F3E5AB',dark:'#AA8529'},
+darkgray:'#171717',
+brandBlack:'#0f0f0f',
+surface:'#141414'
+},
+fontFamily:{
+serif:['Playfair Display','serif'],
+sans:['Inter','sans-serif']
+}
+}
+}
+}
+</script>
+
+<style>
+body{background:#050505;color:#fff;}
+.card-hover{transition:all .4s ease;}
+.card-hover:hover{transform:translateY(-6px);box-shadow:0 20px 40px -10px rgba(212,175,55,.2);}
+</style>
+</head>
+
+<body class="font-sans pb-20">
+
+<div class="max-w-7xl mx-auto px-6 mt-16 space-y-24">
+
+<!-- ================= CONCEPT 1 (3 CARDS) ================= -->
+<section>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+<!-- Repeat Card -->
+<div class="bg-darkgray border border-white/10 rounded-2xl overflow-hidden card-hover group">
+<div class="relative h-64 overflow-hidden">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">
+Premium
+</div>
+</div>
+
+<div class="p-6">
+<h3 class="text-3xl font-serif mb-2 group-hover:text-gold transition">Rolls Royce Ghost</h3>
+<p class="text-gray-400 text-sm mb-6">Executive luxury and unmatched comfort.</p>
+
+<div class="grid grid-cols-2 gap-4 mb-8 text-sm text-gray-300">
+<div>4 Passengers</div><div>Multi-Language</div>
+<div>4-Zone AC</div><div>2 Large Bags</div>
+<div>Automatic</div><div>Starlight Roof</div>
+</div>
+
+<button class="w-full bg-gold text-black font-semibold py-3 rounded-lg mb-3">
+Book Now
+</button>
+
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-lg flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+</div>
+
+<!-- Duplicate twice -->
+<div class="bg-darkgray border border-white/10 rounded-2xl overflow-hidden card-hover group">
+<div class="relative h-64 overflow-hidden">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-full object-cover">
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">Premium</div>
+</div>
+<div class="p-6">
+<h3 class="text-3xl font-serif mb-2">Rolls Royce Ghost</h3>
+<p class="text-gray-400 text-sm mb-6">Executive luxury and unmatched comfort.</p>
+<div class="grid grid-cols-2 gap-4 mb-8 text-sm text-gray-300">
+<div>4 Passengers</div><div>Multi-Language</div>
+<div>4-Zone AC</div><div>2 Large Bags</div>
+<div>Automatic</div><div>Starlight Roof</div>
+</div>
+<button class="w-full bg-gold text-black py-3 rounded-lg mb-3">Book Now</button>
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-lg flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+</div>
+
+<div class="bg-darkgray border border-white/10 rounded-2xl overflow-hidden card-hover group">
+<div class="relative h-64 overflow-hidden">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-full object-cover">
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">Premium</div>
+</div>
+<div class="p-6">
+<h3 class="text-3xl font-serif mb-2">Rolls Royce Ghost</h3>
+<p class="text-gray-400 text-sm mb-6">Executive luxury and unmatched comfort.</p>
+<div class="grid grid-cols-2 gap-4 mb-8 text-sm text-gray-300">
+<div>4 Passengers</div><div>Multi-Language</div>
+<div>4-Zone AC</div><div>2 Large Bags</div>
+<div>Automatic</div><div>Starlight Roof</div>
+</div>
+<button class="w-full bg-gold text-black py-3 rounded-lg mb-3">Book Now</button>
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-lg flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ================= CONCEPT 7 (3 CARDS) ================= -->
+<section>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+<!-- Card -->
+<div class="bg-brandBlack rounded-3xl border border-gold/20 p-4 text-center relative">
+<div class="relative rounded-2xl overflow-hidden mb-5">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-52 object-cover">
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">Premium</div>
+</div>
+
+<h3 class="text-2xl font-serif text-gold mb-2">Rolls Royce Ghost</h3>
+
+<button class="w-full bg-gradient-to-r from-gold to-gold-dark text-black py-3 rounded-full mb-3">
+Book Now
+</button>
+
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-full flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+
+<!-- Duplicate Twice -->
+<div class="bg-brandBlack rounded-3xl border border-gold/20 p-4 text-center relative">
+<div class="relative rounded-2xl overflow-hidden mb-5">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-52 object-cover">
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">Premium</div>
+</div>
+<h3 class="text-2xl font-serif text-gold mb-2">Rolls Royce Ghost</h3>
+<button class="w-full bg-gradient-to-r from-gold to-gold-dark text-black py-3 rounded-full mb-3">Book Now</button>
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-full flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+
+<div class="bg-brandBlack rounded-3xl border border-gold/20 p-4 text-center relative">
+<div class="relative rounded-2xl overflow-hidden mb-5">
+<img src="./13-removebg-preview-r3uxnd1y5x1i5abp27xna9wa5dcaif4hc9pwfv5s3s-removebg-preview (1).png"
+class="w-full h-52 object-cover">
+<div class="absolute top-4 right-4 bg-gold text-black text-xs font-bold px-3 py-1 rounded-full uppercase">Premium</div>
+</div>
+<h3 class="text-2xl font-serif text-gold mb-2">Rolls Royce Ghost</h3>
+<button class="w-full bg-gradient-to-r from-gold to-gold-dark text-black py-3 rounded-full mb-3">Book Now</button>
+<button class="w-full bg-[#25D366] text-white font-semibold py-3 rounded-full flex items-center justify-center gap-2 transition-all duration-300 hover:bg-transparent hover:border hover:border-[#25D366] hover:text-[#25D366]">
+<svg class="w-5 h-5 fill-current"><use href="#icon-whatsapp"/></svg>
+WhatsApp
+</button>
+</div>
+
+</div>
+</section>
+
+</div>
+
+<!-- WhatsApp SVG Icon -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+<symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+<path d="M20.52 3.48A11.89 11.89 0 0012.06 0C5.46 0 .11 5.36.11 11.96c0 2.11.55 4.18 1.6 6.01L0 24l6.2-1.63a11.9 11.9 0 005.86 1.5h.01c6.6 0 11.95-5.36 11.95-11.96 0-3.2-1.25-6.21-3.5-8.43z"/>
+</symbol>
+</svg>
+
+</body>
+</html>

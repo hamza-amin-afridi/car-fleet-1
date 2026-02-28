@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleet Categories</title>
+
+  <style>
+    :root {
+      --primary: #F0971F;
+      --black: #0f0f0f;
+      --card: #181818;
+      --text-light: #aaaaaa;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    /* SECTION */
+
+    .fleet-section {
+      padding: 110px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 70px;
+      font-weight: 600;
+    }
+
+    .section-title span {
+      color: var(--primary);
+    }
+
+    /* GRID */
+
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    /* CARD */
+
+    .fleet-card {
+      background: var(--card);
+      border-radius: 25px;
+      overflow: hidden;
+      border: 2px solid var(--primary);
+      transition: 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 25px rgba(240, 151, 31, 0.08);
+    }
+
+    .fleet-card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 15px 40px rgba(240, 151, 31, 0.25);
+    }
+
+    /* Highlight middle slightly bigger */
+
+    .fleet-card.popular {
+      transform: scale(1.05);
+    }
+
+    /* Badge */
+
+    .badge {
+      position: absolute;
+      background: var(--primary);
+      color: #000;
+      padding: 6px 14px;
+      font-size: 12px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      top: 20px;
+      right: 20px;
+    }
+
+    .fleet-card.popular {
+      position: relative;
+    }
+
+    /* Image */
+
+    .fleet-image {
+      background: #111;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .fleet-image img {
+      width: 100%;
+      height: 200px;
+      border-radius: 15px;
+      object-fit: contain;
+    }
+
+    /* Content */
+
+    .fleet-content {
+      padding: 35px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fleet-content h3 {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .fleet-content p {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 20px;
+    }
+
+    /* Divider */
+
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    /* Feature list */
+
+    .feature-list {
+      list-style: none;
+      margin-bottom: 25px;
+    }
+
+    .feature-list li {
+      font-size: 14px;
+      padding: 9px 0;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    .feature-list li:last-child {
+      border: none;
+    }
+
+    /* Footer */
+
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .passengers {
+      font-size: 13px;
+      color: #ccc;
+    }
+
+    /* Button */
+
+    .btn {
+      padding: 10px 22px;
+      border-radius: 30px;
+      border: 1.5px solid var(--primary);
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 13px;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary);
+      color: #000;
+    }
+
+    /* Popular button filled */
+
+    .popular .btn {
+      background: var(--primary);
+      color: #000;
+    }
+
+    .popular .btn:hover {
+      background: #ffb357;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px) {
+      .section-title {
+        font-size: 30px;
+      }
+
+      .fleet-card.popular {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="fleet-section">
+
+    <h2 class="section-title">Our <span>Luxury Fleet</span></h2>
+
+    <div class="fleet-grid">
+
+      <!-- Sedans -->
+      <div class="fleet-card">
+        <div class="fleet-image">
+          <img
+            src="https://www.goodwood.com/globalassets/.road--racing/road/news/2020/6-june/list-dan-trent-luxury-cars-2020/bmw-i7-2600.jpg?rxy=0.5,0.5"
+            alt="Luxury Sedans">
+        </div>
+        <div class="fleet-content">
+          <h3>Luxury Sedans</h3>
+          <p>Premium comfort for executive travel</p>
+          <div class="divider"></div>
+
+          <ul class="feature-list">
+            <li>Mercedes S-Class</li>
+            <li>BMW 7 Series</li>
+            <li>Audi A8</li>
+          </ul>
+
+          <div class="card-footer">
+            <span class="passengers">3 Passengers</span>
+            <a href="#" class="btn">View Fleet →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUVs (Popular) -->
+      <div class="fleet-card popular">
+        <div class="badge">MOST POPULAR</div>
+        <div class="fleet-image">
+          <img
+            src="https://www.goodwood.com/globalassets/.road--racing/road/news/2020/6-june/list-dan-trent-luxury-cars-2020/bmw-i7-2600.jpg?rxy=0.5,0.5"
+            alt="Luxury SUVs">
+        </div>
+        <div class="fleet-content">
+          <h3>Luxury SUVs</h3>
+          <p>Spacious elegance for every journey</p>
+          <div class="divider"></div>
+
+          <ul class="feature-list">
+            <li>Range Rover</li>
+            <li>Cadillac Escalade</li>
+            <li>GMC Yukon</li>
+          </ul>
+
+          <div class="card-footer">
+            <span class="passengers">6 Passengers</span>
+            <a href="#" class="btn">View Fleet →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buses -->
+      <div class="fleet-card">
+        <div class="fleet-image">
+          <img
+            src="https://www.goodwood.com/globalassets/.road--racing/road/news/2020/6-june/list-dan-trent-luxury-cars-2020/bmw-i7-2600.jpg?rxy=0.5,0.5"
+            alt="Luxury Buses">
+        </div>
+        <div class="fleet-content">
+          <h3>Luxury Buses</h3>
+          <p>Group travel in ultimate style</p>
+          <div class="divider"></div>
+
+          <ul class="feature-list">
+            <li>Mercedes Sprinter</li>
+            <li>Executive Coaches</li>
+            <li>VIP Coasters</li>
+          </ul>
+
+          <div class="card-footer">
+            <span class="passengers">12–22 Passengers</span>
+            <a href="#" class="btn">View Fleet →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>
